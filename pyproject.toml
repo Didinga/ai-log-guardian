@@ -1,10 +1,25 @@
 [project]
 name = "ai-log-guardian"
 version = "0.1.0"
-description = "AI-powered anomaly detection for server logs"
 dependencies = [
     "pandas",
     "scikit-learn",
     "matplotlib",
-    "ruff"
 ]
+
+[tool.ruff]
+# Nastavení pravidel (E = Error, F = Pyflakes)
+select = ["E", "F"]
+ignore = []
+
+# Ignorujeme automaticky generované složky
+exclude = [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "data",
+]
+
+[tool.ruff.lint]
+# Povolíme ignorování nepoužitých importů v __init__.py
+ignore-init-module-imports = true

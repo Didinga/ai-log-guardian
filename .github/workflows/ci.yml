@@ -25,7 +25,8 @@ jobs:
         run: ruff check . --exit-zero
 
       - name: Run Logic Check
-        # Tento krok ověří, že tvůj kód skutečně funguje a nespadne
         run: |
+          mkdir -p data
           python scripts/generate_logs.py
-          python -m src.main
+          export PYTHONPATH=$PYTHONPATH:.
+          python3 -m src.main

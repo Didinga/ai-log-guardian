@@ -1,0 +1,10 @@
+[project]
+name = "ai-log-guardian"
+version = "0.1.0"
+description = "AI-powered anomaly detection for server logs"
+dependencies = [
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "ruff"
+]

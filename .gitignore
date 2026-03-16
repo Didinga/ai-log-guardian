@@ -1,0 +1,18 @@
+# Python balast
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Data a výstupy (nechceme nahrávat obří logy a dočasné grafy)
+data/*.log
+*.png
+
+# IDE (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Konfigurace
+.env
